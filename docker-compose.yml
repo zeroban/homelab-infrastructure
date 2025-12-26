@@ -1,0 +1,7 @@
+services:
+  hello-homelab:
+    image: traefik/whoami
+    container_name: hello-homelab
+    restart: unless-stopped
+    ports:
+      - "8787:80"
